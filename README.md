@@ -51,4 +51,14 @@ Before you begin **Module 01**, you must have:
 - The GitHub Copilot extension installed and authenticated.
 - A basic understanding of Python, HTML/CSS, and Git.
 
-**[Click here to begin Module 01: The Workshop Setup](tutorials/01-Environment-Setup.md)**
+**[Click here to begin Module 01: The Workshop Setup](docs/tutorials/01-Environment-Setup.md)**
+
+---
+
+## 🛠️ Repository Maintenance (Supervisors)
+
+This repository uses **MkDocs** and **Just** to maintain its own documentation. If you are a supervisor editing or reading these tutorials, you can run the following commands from the root directory:
+
+- `just docs-serve`: Starts a live-reloading MkDocs server at `http://127.0.0.1:8000` to preview the tutorials.
+- `just docs-build`: Compiles the tutorials into static HTML.
+- `just lint`: Runs Ruff formatting to ensure any python scripts in the reference solution remain compliant.
