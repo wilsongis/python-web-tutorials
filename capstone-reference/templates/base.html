@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ title | default('Legacy App') }}</title>
+    
+    <!-- 1. Include Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- 2. Include HTMX for interactivity -->
+    <script src="https://unpkg.com/htmx.org@1.9.10"></script>
+    
+    <!-- 3. Tailwind Configuration (Optional, for brand colors) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: '#1e40af',
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-900 min-h-screen p-8">
+    <div class="max-w-4xl mx-auto">
+        <header class="mb-8 border-b pb-4 flex justify-between items-end">
+            <div>
+                <h1 class="text-3xl font-bold text-brand">Legacy Capstone</h1>
+                <p class="text-sm text-slate-500">Global Standard Reference Implementation</p>
+            </div>
+            <nav class="flex gap-4">
+                <a href="/" class="text-brand hover:underline">Home</a>
+                <a href="/roster" class="text-brand hover:underline">Student Roster</a>
+            </nav>
+        </header>
+        
+        <main>
+            <!-- This is where individual pages will inject their content -->
+            {% block content %}{% endblock %}
+        </main>
+    </div>
+</body>
+</html>

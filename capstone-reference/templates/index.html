@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="bg-white p-6 rounded-lg shadow-md">
+    <h2 class="text-xl font-bold mb-4">Welcome, Junior Developer</h2>
+    <p class="mb-4">This page was rendered by Jinja2 and styled with Tailwind CSS.</p>
+
+    <!-- 4. The HTMX Magic -->
+    <button hx-get="/api/status" hx-target="#status-result"
+        class="bg-brand text-white px-4 py-2 rounded hover:bg-blue-900 transition-colors">
+        Check System Status
+    </button>
+
+    <div id="status-result" class="mt-4 p-4 bg-slate-100 rounded text-sm text-slate-600">
+        Status will appear here...
+    </div>
+</div>
+{% endblock %}

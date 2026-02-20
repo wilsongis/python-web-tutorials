@@ -1,0 +1,27 @@
+# Run the development server
+run:
+    uv run uvicorn main:app --reload
+
+# Run all tests
+test:
+    uv run pytest
+
+# Run the linter and auto-formatter
+lint:
+    uv run ruff check . --fix
+    uv run ruff format .
+
+# Run the full suite (lint then test)
+check: lint test
+
+# Start the database container in the background
+db-up:
+    podman compose up -d
+
+# Stop the database container
+db-down:
+    podman compose down
+
+# Destroy the database container and wipe all data volumes
+db-nuke:
+    podman compose down -v

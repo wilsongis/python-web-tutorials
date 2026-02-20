@@ -1,0 +1,54 @@
+# Legacy Tech Stack - Student Onboarding
+
+Welcome to the **Legacy Tech Stack**. This repository contains the official, step-by-step onboarding curriculum for Junior Student Developers. 
+
+By completing these tutorials, you will learn how to build, test, and deploy web applications that strictly adhere to our **Global Standard** for speed, consistency, and simplicity.
+
+---
+
+## 🎯 The Philosophy
+
+The Legacy Tech Stack rejects unnecessary complexity. We do not use heavy Single Page Application (SPA) frameworks like React or Angular unless absolutely necessary. We prioritize:
+- **Speed & Determinism:** Using the `uv` package manager.
+- **Simplicity:** Server-rendered HTML (Jinja2) augmented with HTMX attributes for interactivity.
+- **Isolation:** Running our data layer in containerized environments (Podman).
+- **Automation:** Standardizing every project's workflow using `just`.
+
+---
+
+## 📚 Curriculum Overview
+
+Please complete the modules in the following order. You maps your progress by building a fully-functional Capstone Project from scratch.
+
+1. [**Module 01: The Workshop Setup**](tutorials/01-Environment-Setup.md)  
+   Configure your Apple Silicon or Windows 11 (WSL2) environment with `uv`, `just`, and `podman`.
+2. [**Module 02: The Master Plan (Documentation & AI)**](tutorials/02-The-Master-Plan.md)  
+   Learn how to use `AGENTS.md` and collaborate with the "Legacy Mentor" AI for pair-programming and Compliance Audits.
+3. [**Module 03: The Backend Foundation**](tutorials/03-Backend-Foundation.md)  
+   Initialize a Python project, build a FastAPI web server, write Pytest tests, and enforce Ruff linting using a `justfile`.
+4. [**Module 04: The Data Layer**](tutorials/04-Data-Layer.md)  
+   Spin up an isolated PostgreSQL & PostGIS database using Podman and connect it to your backend with SQLAlchemy.
+5. [**Module 05: The Dynamic Frontend**](tutorials/05-Dynamic-Frontend.md)  
+   Serve HTML using Jinja2 templates, style with Tailwind CSS, and make the UI dynamic with HTMX attributes.
+6. [**Module 06: Capstone Compliance**](tutorials/06-Capstone-Compliance.md)  
+   Build a "Student Roster" feature and submit your entire repository for the ultimate AI Compliance Audit.
+
+---
+
+## 🤖 The Legacy Mentor
+
+Throughout this course, you will be audited by the **Legacy Mentor**, our standardized AI Persona designed to enforce codebase compliance.
+
+*Note for Supervisors: Ensure students are provided with the Legacy Mentor Prompt to paste into their AI Chat windows before they run their audits at the end of Module 03, 04, 05, and 06.*
+
+---
+
+## ⚙️ Prerequisites
+
+Before you begin **Module 01**, you must have:
+- A macOS (Apple Silicon) or Windows 11 computer.
+- Google Antigravity or Visual Studio Code installed.
+- The GitHub Copilot extension installed and authenticated.
+- A basic understanding of Python, HTML/CSS, and Git.
+
+**[Click here to begin Module 01: The Workshop Setup](tutorials/01-Environment-Setup.md)**
