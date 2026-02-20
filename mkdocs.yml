@@ -1,0 +1,28 @@
+site_name: Legacy Tech Stack Onboarding
+site_description: Official onboarding curriculum for Junior Student Developers.
+site_author: Legacy Mentor
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - toc.integrate
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+
+docs_dir: docs
+
+nav:
+  - Home: index.md
+  - Tutorials:
+      - 01 Workshop Setup: tutorials/01-Environment-Setup.md
+      - 02 The Master Plan: tutorials/02-The-Master-Plan.md
+      - 03 Backend Foundation: tutorials/03-Backend-Foundation.md
+      - 04 Data Layer: tutorials/04-Data-Layer.md
+      - 05 Dynamic Frontend: tutorials/05-Dynamic-Frontend.md
+      - 06 Capstone: tutorials/06-Capstone-Compliance.md
+  - The Mentor: LEGACY_MENTOR_PROMPT.md

@@ -20,17 +20,17 @@ The Legacy Tech Stack rejects unnecessary complexity. We do not use heavy Single
 
 Please complete the modules in the following order. You maps your progress by building a fully-functional Capstone Project from scratch.
 
-1. [**Module 01: The Workshop Setup**](tutorials/01-Environment-Setup.md)  
+1. [**Module 01: The Workshop Setup**](docs/tutorials/01-Environment-Setup.md)  
    Configure your Apple Silicon or Windows 11 (WSL2) environment with `uv`, `just`, and `podman`.
-2. [**Module 02: The Master Plan (Documentation & AI)**](tutorials/02-The-Master-Plan.md)  
+2. [**Module 02: The Master Plan (Documentation & AI)**](docs/tutorials/02-The-Master-Plan.md)  
    Learn how to use `AGENTS.md` and collaborate with the "Legacy Mentor" AI for pair-programming and Compliance Audits.
-3. [**Module 03: The Backend Foundation**](tutorials/03-Backend-Foundation.md)  
+3. [**Module 03: The Backend Foundation**](docs/tutorials/03-Backend-Foundation.md)  
    Initialize a Python project, build a FastAPI web server, write Pytest tests, and enforce Ruff linting using a `justfile`.
-4. [**Module 04: The Data Layer**](tutorials/04-Data-Layer.md)  
+4. [**Module 04: The Data Layer**](docs/tutorials/04-Data-Layer.md)  
    Spin up an isolated PostgreSQL & PostGIS database using Podman and connect it to your backend with SQLAlchemy.
-5. [**Module 05: The Dynamic Frontend**](tutorials/05-Dynamic-Frontend.md)  
+5. [**Module 05: The Dynamic Frontend**](docs/tutorials/05-Dynamic-Frontend.md)  
    Serve HTML using Jinja2 templates, style with Tailwind CSS, and make the UI dynamic with HTMX attributes.
-6. [**Module 06: Capstone Compliance**](tutorials/06-Capstone-Compliance.md)  
+6. [**Module 06: Capstone Compliance**](docs/tutorials/06-Capstone-Compliance.md)  
    Build a "Student Roster" feature and submit your entire repository for the ultimate AI Compliance Audit.
 
 ---
