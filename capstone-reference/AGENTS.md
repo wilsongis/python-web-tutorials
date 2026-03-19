@@ -8,7 +8,7 @@
 - **Frontend:** Jinja2 + HTMX + Tailwind CSS
 - **Backend:** Python 3.x + FastAPI
 - **Database:** PostgreSQL with PostGIS
-- **Tooling:** uv, just, podman
+- **Tooling:** uv, specify (spec-kit), just, podman
 - **Linting:** Ruff
 - **Testing:** Pytest
 
@@ -19,7 +19,16 @@
 - **DO NOT:** Write heavy client-side JavaScript (use HTMX attributes instead).
 
 ## 4. Commands
-We use `just` for task running.
+We use two command layers.
+
+Spec-driven workflow (`spec-kit`):
+- `/speckit.constitution`: Define and maintain project principles.
+- `/speckit.specify`     : Define feature requirements and outcomes.
+- `/speckit.plan`        : Produce technical implementation plans.
+- `/speckit.tasks`       : Generate actionable implementation tasks.
+- `/speckit.implement`   : Execute the generated tasks.
+
+Execution workflow (`just`):
 - `just run`     : Starts the FastAPI development server.
 - `just test`    : Runs the pytest suite.
 - `just lint`    : Auto-formats and checks code with Ruff.
@@ -40,6 +49,7 @@ We use `just` for task running.
   - `base.html`: The master layout and script imports.
   - `index.html`: The homepage.
   - `roster.html`: The capstone roster feature.
+- `spec artifacts/`: Constitution, specification, plan, and tasks used to drive implementation.
 
 ## 6. Resources
 - [FastAPI Documentation](https://fastapi.tiangolo.com/)
@@ -47,3 +57,4 @@ We use `just` for task running.
 - [Tailwind CSS Documentation](https://tailwindcss.com/docs)
 - [Just Command Runner](https://just.systems/man/en/)
 - [uv Package Manager](https://github.com/astral-sh/uv)
+- [spec-kit](https://github.com/github/spec-kit)

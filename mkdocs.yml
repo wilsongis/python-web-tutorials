@@ -21,6 +21,7 @@ nav:
   - Tutorials:
       - 01 Workshop Setup: tutorials/01-Environment-Setup.md
       - 02 The Master Plan: tutorials/02-The-Master-Plan.md
+      - 02.5 Spec-Driven Development: tutorials/02b-Spec-Driven-Development.md
       - 03 Backend Foundation: tutorials/03-Backend-Foundation.md
       - 04 Data Layer: tutorials/04-Data-Layer.md
       - 05 Dynamic Frontend: tutorials/05-Dynamic-Frontend.md

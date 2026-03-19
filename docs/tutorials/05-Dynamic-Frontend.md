@@ -1,28 +1,31 @@
 # Module 05: The Dynamic Frontend
 
-The Legacy Tech Stack rejects the complexity of heavy Single Page Applications (SPAs) like React or Angular for most use cases. Instead, we use a concept called **Hypermedia as the Engine of Application State (HATEOAS).** 
+The Legacy Tech Stack rejects the complexity of heavy Single Page Applications (SPAs) like React or Angular for most use cases. Instead, we use a concept called **Hypermedia as the Engine of Application State (HATEOAS).**
 
 This means our backend (FastAPI) will render HTML directly using **Jinja2** templates, and our frontend will become dynamic and interactive using HTML attributes provided by **HTMX**. For styling, we use utility classes from **Tailwind CSS**.
 
----
+______________________________________________________________________
 
 ## 1. Installing Frontend Dependencies
 
 First, we need to add the templating engine to our Python environment so FastAPI can render HTML.
 
 Run the following in your terminal:
+
 ```bash
 uv add jinja2 python-multipart
 ```
+
 *(We add `python-multipart` because dealing with HTML forms requires it).*
 
----
+______________________________________________________________________
 
 ## 2. Setting Up the Template Directory
 
-By convention, FastAPI looks for HTML files in a directory called `templates`. 
+By convention, FastAPI looks for HTML files in a directory called `templates`.
 
 1. Create the `templates` directory:
+
 ```bash
 mkdir templates
 ```
@@ -30,6 +33,7 @@ mkdir templates
 2. Inside that directory, create your layout file. A "layout" or "base" file contains the shell of your website (the `<head>`, the navigation bar, etc.) so you don't have to rewrite it for every page.
 
 Create `templates/base.html`:
+
 ```html
 <!DOCTYPE html>
 <html lang="en">
@@ -71,9 +75,11 @@ Create `templates/base.html`:
 </body>
 </html>
 ```
+
 *Note: In production, we compile Tailwind CSS. For this tutorial, we are using the CDN script for simplicity.*
 
 3. Now, create your homepage template at `templates/index.html`:
+
 ```html
 {% extends "base.html" %}
 
@@ -98,11 +104,13 @@ Create `templates/base.html`:
 ```
 
 ### Understanding the HTMX Magic
+
 Look closely at the `<button>` tag above:
+
 - `hx-get="/api/status"`: When you click this button, HTMX sends a GET request to that URL.
 - `hx-target="#status-result"`: HTMX takes whatever HTML the backend responds with and injects it directly into the `div` with that ID. **No JavaScript was written by you to achieve this!**
 
----
+______________________________________________________________________
 
 ## 3. Wiring Jinja2 and HTMX to FastAPI
 
@@ -146,29 +154,33 @@ def get_system_status():
 ```
 
 **Notice the difference?**
+
 - The `/` endpoint returns a *full* HTML page using Jinja2 templates.
 - The `/api/status` endpoint returns a *partial snippet* of HTML. This is exactly what HTMX expects!
 
----
+______________________________________________________________________
 
 ## 4. Test It Out
 
 Start your server:
+
 ```bash
 just run
 ```
 
-Navigate to `http://127.0.0.1:8000`. 
-1. You should see a beautifully styled webpage (thanks to Tailwind).
-2. Click the **"Check System Status"** button. The box below it should instantly update with a styled success message and timestamp, without the page refreshing (thanks to HTMX).
+Navigate to `http://127.0.0.1:8000`.
 
----
+1. You should see a beautifully styled webpage (thanks to Tailwind).
+1. Click the **"Check System Status"** button. The box below it should instantly update with a styled success message and timestamp, without the page refreshing (thanks to HTMX).
+
+______________________________________________________________________
 
 ## 5. Update `AGENTS.md`
 
-Update your project context so the AI understands your frontend architecture. 
+Update your project context so the AI understands your frontend architecture.
 
 In `AGENTS.md`, update the **Project Map**:
+
 ```markdown
 ## 5. Project Map
 - `main.py`: The FastAPI application and endpoints.
@@ -180,7 +192,7 @@ In `AGENTS.md`, update the **Project Map**:
   - `index.html`: The homepage.
 ```
 
----
+______________________________________________________________________
 
 ## The Audit
 
@@ -188,8 +200,8 @@ Open your AI Chat panel. Using the Legacy Mentor system prompt, paste your updat
 
 Tell the Mentor: *"Please perform a Compliance Audit on my Dynamic Frontend implementation."*
 
-If the Mentor flags an anomaly regarding your use of HTMX attributes or Tailwind classes, fix the code and resubmit. 
+If the Mentor flags an anomaly regarding your use of HTMX attributes or Tailwind classes, fix the code and resubmit.
 
-If you receive a clean report, you are ready for the final test! 
+If you receive a clean report, you are ready for the final test!
 
 Proceed to **Module 06: Capstone Compliance**.
